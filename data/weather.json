@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T04:33",
+ "asOf": "2026-12-03T04:06",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -447,81 +447,93 @@
    }
   },
   "2026-12-03": {
-   "k": "cloud",
-   "txt": "Bedeckt",
-   "max": 17,
-   "min": 6,
-   "rain": 5,
+   "k": "part",
+   "txt": "Teils sonnig",
+   "max": 18,
+   "min": 4,
+   "rain": 0,
    "wind": {
     "dir": "NNO",
     "kmh": 7,
-    "txt": "schwach, Böen bis 13 km/h"
+    "txt": "schwach, Böen bis 14 km/h"
    }
   },
   "2026-12-04": {
    "k": "cloud",
    "txt": "Bedeckt",
    "max": 18,
-   "min": 7,
+   "min": 6,
    "rain": 3,
    "wind": {
-    "dir": "NO",
-    "kmh": 6,
-    "txt": "schwach, Böen bis 12 km/h"
+    "dir": "NNO",
+    "kmh": 7,
+    "txt": "schwach, Böen bis 14 km/h"
    }
   },
   "2026-12-05": {
    "k": "cloud",
    "txt": "Überwiegend bewölkt",
-   "max": 18,
-   "min": 5,
-   "rain": 10,
+   "max": 17,
+   "min": 7,
+   "rain": 6,
    "wind": {
     "dir": "N",
-    "kmh": 6,
-    "txt": "schwach, Böen bis 14 km/h"
+    "kmh": 10,
+    "txt": "schwach, Böen bis 23 km/h"
    }
   },
   "2026-12-06": {
-   "k": "rain",
-   "txt": "Einzelne Schauer",
-   "max": 14,
-   "min": 7,
-   "rain": 13,
+   "k": "part",
+   "txt": "Teils sonnig",
+   "max": 17,
+   "min": 10,
+   "rain": 10,
    "wind": {
     "dir": "NO",
     "kmh": 17,
-    "txt": "mäßig, Böen bis 34 km/h"
+    "txt": "mäßig, Böen bis 38 km/h"
    }
   },
   "2026-12-07": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 16,
-   "min": 12,
+   "max": 17,
+   "min": 7,
    "rain": 4,
    "wind": {
     "dir": "NO",
-    "kmh": 26,
-    "txt": "mäßig, Böen bis 51 km/h"
+    "kmh": 16,
+    "txt": "mäßig, Böen bis 32 km/h"
    }
   },
   "2026-12-08": {
    "k": "sun",
    "txt": "Überwiegend sonnig",
-   "max": 15,
-   "min": 7,
+   "max": 17,
+   "min": 6,
    "rain": 5,
    "wind": {
-    "dir": "NO",
-    "kmh": 18,
-    "txt": "mäßig, Böen bis 36 km/h"
+    "dir": "NNO",
+    "kmh": 9,
+    "txt": "schwach, Böen bis 19 km/h"
+   }
+  },
+  "2026-12-09": {
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
+   "max": 16,
+   "min": 6,
+   "rain": 5,
+   "wind": {
+    "dir": "NNW",
+    "kmh": 10,
+    "txt": "schwach, Böen bis 20 km/h"
    }
   }
  },
  "src": "Open-Meteo",
  "sea": {
-  "temp": 20,
+  "temp": 19,
   "txt": "Bucht von Alcúdia, Modellwert Open-Meteo"
  }
 }
