@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T16:21",
+ "asOf": "2026-12-04T23:44",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -459,27 +459,27 @@
    }
   },
   "2026-12-04": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 19,
+   "k": "part",
+   "txt": "Teils sonnig",
+   "max": 18,
    "min": 6,
    "rain": 0,
    "wind": {
     "dir": "NO",
     "kmh": 7,
-    "txt": "schwach, Böen bis 13 km/h"
+    "txt": "schwach, Böen bis 16 km/h"
    }
   },
   "2026-12-05": {
    "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 18,
+   "txt": "Bedeckt",
+   "max": 17,
    "min": 6,
-   "rain": 5,
+   "rain": 0,
    "wind": {
-    "dir": "NNW",
-    "kmh": 11,
-    "txt": "schwach, Böen bis 24 km/h"
+    "dir": "N",
+    "kmh": 8,
+    "txt": "schwach, Böen bis 18 km/h"
    }
   },
   "2026-12-06": {
@@ -487,59 +487,59 @@
    "txt": "Bedeckt",
    "max": 17,
    "min": 8,
-   "rain": 10,
+   "rain": 18,
    "wind": {
     "dir": "NO",
-    "kmh": 15,
-    "txt": "mäßig, Böen bis 33 km/h"
+    "kmh": 13,
+    "txt": "mäßig, Böen bis 28 km/h"
    }
   },
   "2026-12-07": {
    "k": "sun",
    "txt": "Überwiegend sonnig",
-   "max": 18,
-   "min": 5,
+   "max": 19,
+   "min": 7,
    "rain": 0,
    "wind": {
     "dir": "NO",
     "kmh": 13,
-    "txt": "mäßig, Böen bis 30 km/h"
+    "txt": "mäßig, Böen bis 27 km/h"
    }
   },
   "2026-12-08": {
    "k": "sun",
-   "txt": "Sonnig",
+   "txt": "Überwiegend sonnig",
    "max": 17,
-   "min": 4,
+   "min": 5,
    "rain": 0,
    "wind": {
     "dir": "NNO",
-    "kmh": 11,
-    "txt": "schwach, Böen bis 24 km/h"
+    "kmh": 6,
+    "txt": "schwach, Böen bis 12 km/h"
    }
   },
   "2026-12-09": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 16,
+   "k": "cloud",
+   "txt": "Überwiegend bewölkt",
+   "max": 17,
    "min": 3,
    "rain": 0,
    "wind": {
-    "dir": "NW",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 25 km/h"
+    "dir": "N",
+    "kmh": 7,
+    "txt": "schwach, Böen bis 18 km/h"
    }
   },
   "2026-12-10": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
    "max": 16,
-   "min": 9,
-   "rain": 3,
+   "min": 10,
+   "rain": 4,
    "wind": {
-    "dir": "NNO",
+    "dir": "NW",
     "kmh": 13,
-    "txt": "mäßig, Böen bis 25 km/h"
+    "txt": "mäßig, Böen bis 26 km/h"
    }
   }
  },
