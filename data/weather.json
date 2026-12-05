@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T23:44",
+ "asOf": "2026-12-05T09:26",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -472,26 +472,26 @@
   },
   "2026-12-05": {
    "k": "cloud",
-   "txt": "Bedeckt",
+   "txt": "Überwiegend bewölkt",
    "max": 17,
    "min": 6,
-   "rain": 0,
+   "rain": 3,
    "wind": {
-    "dir": "N",
-    "kmh": 8,
-    "txt": "schwach, Böen bis 18 km/h"
+    "dir": "NNW",
+    "kmh": 10,
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-06": {
    "k": "cloud",
-   "txt": "Bedeckt",
-   "max": 17,
+   "txt": "Überwiegend bewölkt",
+   "max": 18,
    "min": 8,
    "rain": 18,
    "wind": {
     "dir": "NO",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 28 km/h"
+    "kmh": 11,
+    "txt": "schwach, Böen bis 23 km/h"
    }
   },
   "2026-12-07": {
@@ -502,44 +502,56 @@
    "rain": 0,
    "wind": {
     "dir": "NO",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 27 km/h"
+    "kmh": 14,
+    "txt": "mäßig, Böen bis 30 km/h"
    }
   },
   "2026-12-08": {
    "k": "sun",
    "txt": "Überwiegend sonnig",
    "max": 17,
-   "min": 5,
+   "min": 4,
    "rain": 0,
    "wind": {
     "dir": "NNO",
-    "kmh": 6,
-    "txt": "schwach, Böen bis 12 km/h"
+    "kmh": 7,
+    "txt": "schwach, Böen bis 13 km/h"
    }
   },
   "2026-12-09": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 17,
-   "min": 3,
+   "k": "part",
+   "txt": "Teils sonnig",
+   "max": 18,
+   "min": 4,
    "rain": 0,
    "wind": {
     "dir": "N",
-    "kmh": 7,
-    "txt": "schwach, Böen bis 18 km/h"
+    "kmh": 9,
+    "txt": "schwach, Böen bis 20 km/h"
    }
   },
   "2026-12-10": {
    "k": "sun",
    "txt": "Überwiegend sonnig",
    "max": 16,
-   "min": 10,
-   "rain": 4,
+   "min": 8,
+   "rain": 3,
    "wind": {
     "dir": "NW",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 26 km/h"
+    "kmh": 16,
+    "txt": "mäßig, Böen bis 30 km/h"
+   }
+  },
+  "2026-12-11": {
+   "k": "cloud",
+   "txt": "Bedeckt",
+   "max": 17,
+   "min": 11,
+   "rain": 12,
+   "wind": {
+    "dir": "W",
+    "kmh": 23,
+    "txt": "mäßig, Böen bis 49 km/h"
    }
   }
  },
