@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T04:39",
+ "asOf": "2026-12-10T19:57",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -532,86 +532,86 @@
   },
   "2026-12-10": {
    "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "txt": "Sonnig",
    "max": 17,
    "min": 4,
    "rain": 0,
    "wind": {
     "dir": "NNW",
-    "kmh": 11,
-    "txt": "schwach, Böen bis 24 km/h"
+    "kmh": 10,
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-11": {
    "k": "part",
    "txt": "Teils sonnig",
-   "max": 17,
+   "max": 18,
    "min": 6,
    "rain": 0,
    "wind": {
-    "dir": "NNW",
-    "kmh": 14,
-    "txt": "mäßig, Böen bis 31 km/h"
+    "dir": "N",
+    "kmh": 8,
+    "txt": "schwach, Böen bis 20 km/h"
    }
   },
   "2026-12-12": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 18,
    "min": 6,
-   "rain": 3,
+   "rain": 5,
    "wind": {
-    "dir": "N",
-    "kmh": 6,
-    "txt": "schwach, Böen bis 12 km/h"
+    "dir": "ONO",
+    "kmh": 7,
+    "txt": "schwach, Böen bis 15 km/h"
    }
   },
   "2026-12-13": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 18,
-   "min": 7,
-   "rain": 0,
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
+   "max": 19,
+   "min": 6,
+   "rain": 1,
    "wind": {
     "dir": "NNW",
     "kmh": 10,
-    "txt": "schwach, Böen bis 25 km/h"
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-14": {
    "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "txt": "Sonnig",
    "max": 19,
    "min": 6,
    "rain": 0,
    "wind": {
     "dir": "N",
     "kmh": 7,
-    "txt": "schwach, Böen bis 17 km/h"
+    "txt": "schwach, Böen bis 15 km/h"
    }
   },
   "2026-12-15": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 18,
-   "min": 9,
+   "min": 6,
    "rain": 0,
    "wind": {
-    "dir": "NNW",
-    "kmh": 9,
-    "txt": "schwach, Böen bis 17 km/h"
+    "dir": "NNO",
+    "kmh": 6,
+    "txt": "schwach, Böen bis 11 km/h"
    }
   },
   "2026-12-16": {
-   "k": "cloud",
-   "txt": "Bedeckt",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 17,
-   "min": 12,
+   "min": 10,
    "rain": 0,
    "wind": {
-    "dir": "SO",
-    "kmh": 10,
-    "txt": "schwach, Böen bis 24 km/h"
+    "dir": "SSW",
+    "kmh": 14,
+    "txt": "mäßig, Böen bis 26 km/h"
    }
   }
  },
