@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T12:55",
+ "asOf": "2026-12-16T22:23",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -619,71 +619,71 @@
    "txt": "Gewitter",
    "max": 17,
    "min": 9,
-   "rain": 80,
+   "rain": 85,
    "wind": {
     "dir": "SW",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 44 km/h"
+    "kmh": 17,
+    "txt": "mäßig, Böen bis 40 km/h"
    }
   },
   "2026-12-18": {
    "k": "cloud",
-   "txt": "Überwiegend bewölkt, vereinzelt Tropfen",
+   "txt": "Überwiegend bewölkt",
    "max": 16,
-   "min": 10,
-   "rain": 33,
+   "min": 11,
+   "rain": 15,
    "wind": {
     "dir": "WSW",
     "kmh": 28,
-    "txt": "mäßig, Böen bis 61 km/h"
+    "txt": "mäßig, Böen bis 56 km/h"
    }
   },
   "2026-12-19": {
    "k": "rain",
-   "txt": "Gewitter",
+   "txt": "Leichter Regen",
    "max": 19,
    "min": 16,
-   "rain": 66,
+   "rain": 49,
    "wind": {
     "dir": "SW",
-    "kmh": 29,
-    "txt": "frisch, Böen bis 68 km/h"
+    "kmh": 30,
+    "txt": "frisch, Böen bis 63 km/h"
    }
   },
   "2026-12-20": {
    "k": "rain",
-   "txt": "Regen",
-   "max": 16,
-   "min": 13,
-   "rain": 78,
+   "txt": "Leichter Regen",
+   "max": 17,
+   "min": 12,
+   "rain": 63,
    "wind": {
     "dir": "W",
-    "kmh": 24,
-    "txt": "mäßig, Böen bis 47 km/h"
+    "kmh": 28,
+    "txt": "mäßig, Böen bis 59 km/h"
    }
   },
   "2026-12-21": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 16,
+   "k": "part",
+   "txt": "Teils sonnig",
+   "max": 15,
    "min": 11,
-   "rain": 11,
+   "rain": 4,
    "wind": {
-    "dir": "NW",
-    "kmh": 36,
-    "txt": "frisch, Böen bis 82 km/h"
+    "dir": "WNW",
+    "kmh": 28,
+    "txt": "mäßig, Böen bis 57 km/h"
    }
   },
   "2026-12-22": {
-   "k": "cloud",
-   "txt": "Bedeckt",
-   "max": 17,
+   "k": "part",
+   "txt": "Teils sonnig, vereinzelt Tropfen",
+   "max": 16,
    "min": 11,
-   "rain": 23,
+   "rain": 16,
    "wind": {
-    "dir": "WNW",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 36 km/h"
+    "dir": "NW",
+    "kmh": 35,
+    "txt": "frisch, Böen bis 71 km/h"
    }
   }
  },
