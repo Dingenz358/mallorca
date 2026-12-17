@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T02:55",
+ "asOf": "2026-12-17T11:32",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -618,12 +618,12 @@
    "k": "rain",
    "txt": "Gewitter",
    "max": 16,
-   "min": 8,
-   "rain": 93,
+   "min": 9,
+   "rain": 95,
    "wind": {
     "dir": "SW",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 36 km/h"
+    "kmh": 20,
+    "txt": "mäßig, Böen bis 47 km/h"
    }
   },
   "2026-12-18": {
@@ -631,71 +631,71 @@
    "txt": "Überwiegend bewölkt",
    "max": 16,
    "min": 11,
-   "rain": 18,
+   "rain": 15,
    "wind": {
     "dir": "WSW",
-    "kmh": 26,
-    "txt": "mäßig, Böen bis 54 km/h"
+    "kmh": 29,
+    "txt": "mäßig, Böen bis 59 km/h"
    }
   },
   "2026-12-19": {
-   "k": "rain",
-   "txt": "Gewitter",
+   "k": "cloud",
+   "txt": "Bedeckt, vereinzelt Tropfen",
    "max": 19,
-   "min": 16,
-   "rain": 48,
+   "min": 15,
+   "rain": 56,
    "wind": {
     "dir": "SW",
-    "kmh": 28,
-    "txt": "mäßig, Böen bis 62 km/h"
+    "kmh": 30,
+    "txt": "frisch, Böen bis 64 km/h"
    }
   },
   "2026-12-20": {
    "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 18,
-   "min": 12,
-   "rain": 53,
+   "txt": "Überwiegend sonnig, vereinzelt Tropfen",
+   "max": 17,
+   "min": 9,
+   "rain": 57,
    "wind": {
     "dir": "WNW",
-    "kmh": 31,
-    "txt": "frisch, Böen bis 67 km/h"
+    "kmh": 37,
+    "txt": "frisch, Böen bis 78 km/h"
    }
   },
   "2026-12-21": {
-   "k": "part",
-   "txt": "Teils sonnig",
+   "k": "sun",
+   "txt": "Sonnig",
    "max": 16,
-   "min": 9,
-   "rain": 5,
+   "min": 11,
+   "rain": 6,
    "wind": {
-    "dir": "WNW",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 40 km/h"
+    "dir": "NW",
+    "kmh": 32,
+    "txt": "frisch, Böen bis 73 km/h"
    }
   },
   "2026-12-22": {
-   "k": "part",
-   "txt": "Teils sonnig, vereinzelt Tropfen",
-   "max": 16,
-   "min": 11,
-   "rain": 16,
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
+   "max": 18,
+   "min": 10,
+   "rain": 23,
    "wind": {
-    "dir": "NW",
-    "kmh": 35,
-    "txt": "frisch, Böen bis 71 km/h"
+    "dir": "WNW",
+    "kmh": 40,
+    "txt": "stark, Böen bis 80 km/h"
    }
   },
   "2026-12-23": {
    "k": "sun",
-   "txt": "Sonnig",
+   "txt": "Sonnig, vereinzelt Tropfen",
    "max": 15,
-   "min": 11,
-   "rain": 13,
+   "min": 9,
+   "rain": 23,
    "wind": {
     "dir": "N",
-    "kmh": 18,
-    "txt": "mäßig, Böen bis 39 km/h"
+    "kmh": 34,
+    "txt": "frisch, Böen bis 63 km/h"
    }
   }
  },
