@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T06:54",
+ "asOf": "2026-12-18T14:21",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -627,47 +627,47 @@
    }
   },
   "2026-12-18": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
+   "k": "rain",
+   "txt": "Leichter Regen",
    "max": 17,
    "min": 12,
-   "rain": 50,
+   "rain": 68,
    "wind": {
     "dir": "WSW",
-    "kmh": 30,
-    "txt": "frisch, Böen bis 59 km/h"
+    "kmh": 29,
+    "txt": "frisch, Böen bis 61 km/h"
    }
   },
   "2026-12-19": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 20,
-   "min": 15,
-   "rain": 18,
+   "min": 16,
+   "rain": 15,
    "wind": {
     "dir": "SW",
-    "kmh": 31,
-    "txt": "frisch, Böen bis 61 km/h"
+    "kmh": 29,
+    "txt": "mäßig, Böen bis 62 km/h"
    }
   },
   "2026-12-20": {
    "k": "part",
-   "txt": "Teils sonnig",
+   "txt": "Teils sonnig, vereinzelt Tropfen",
    "max": 17,
-   "min": 11,
-   "rain": 15,
+   "min": 12,
+   "rain": 20,
    "wind": {
     "dir": "WNW",
-    "kmh": 37,
-    "txt": "frisch, Böen bis 76 km/h"
+    "kmh": 33,
+    "txt": "frisch, Böen bis 68 km/h"
    }
   },
   "2026-12-21": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 16,
-   "min": 12,
-   "rain": 2,
+   "max": 15,
+   "min": 10,
+   "rain": 0,
    "wind": {
     "dir": "NW",
     "kmh": 30,
@@ -675,15 +675,15 @@
    }
   },
   "2026-12-22": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 18,
-   "min": 7,
-   "rain": 38,
+   "k": "rain",
+   "txt": "Leichter Regen",
+   "max": 17,
+   "min": 10,
+   "rain": 40,
    "wind": {
     "dir": "WNW",
     "kmh": 40,
-    "txt": "stark, Böen bis 82 km/h"
+    "txt": "stark, Böen bis 90 km/h"
    }
   },
   "2026-12-23": {
@@ -691,9 +691,9 @@
    "txt": "Sonnig",
    "max": 17,
    "min": 6,
-   "rain": 3,
+   "rain": 4,
    "wind": {
-    "dir": "NNO",
+    "dir": "N",
     "kmh": 11,
     "txt": "schwach, Böen bis 22 km/h"
    }
