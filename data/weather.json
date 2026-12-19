@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T01:53",
+ "asOf": "2026-12-19T10:38",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -640,86 +640,86 @@
   },
   "2026-12-19": {
    "k": "cloud",
-   "txt": "Überwiegend bewölkt, vereinzelt Tropfen",
-   "max": 20,
+   "txt": "Überwiegend bewölkt",
+   "max": 19,
    "min": 16,
-   "rain": 23,
+   "rain": 45,
    "wind": {
     "dir": "SW",
-    "kmh": 30,
-    "txt": "frisch, Böen bis 62 km/h"
+    "kmh": 28,
+    "txt": "mäßig, Böen bis 61 km/h"
    }
   },
   "2026-12-20": {
    "k": "part",
-   "txt": "Teils sonnig, vereinzelt Tropfen",
-   "max": 17,
+   "txt": "Teils sonnig",
+   "max": 18,
    "min": 12,
-   "rain": 30,
+   "rain": 38,
    "wind": {
-    "dir": "WNW",
-    "kmh": 30,
-    "txt": "frisch, Böen bis 62 km/h"
+    "dir": "W",
+    "kmh": 32,
+    "txt": "frisch, Böen bis 66 km/h"
    }
   },
   "2026-12-21": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 15,
    "min": 10,
-   "rain": 3,
+   "rain": 1,
    "wind": {
     "dir": "NW",
-    "kmh": 23,
-    "txt": "mäßig, Böen bis 58 km/h"
+    "kmh": 33,
+    "txt": "frisch, Böen bis 69 km/h"
    }
   },
   "2026-12-22": {
    "k": "rain",
    "txt": "Leichter Regen",
    "max": 15,
-   "min": 10,
-   "rain": 50,
+   "min": 11,
+   "rain": 68,
    "wind": {
     "dir": "NW",
-    "kmh": 30,
-    "txt": "frisch, Böen bis 63 km/h"
+    "kmh": 33,
+    "txt": "frisch, Böen bis 72 km/h"
    }
   },
   "2026-12-23": {
    "k": "sun",
-   "txt": "Sonnig",
-   "max": 16,
-   "min": 8,
-   "rain": 8,
+   "txt": "Überwiegend sonnig",
+   "max": 15,
+   "min": 6,
+   "rain": 10,
    "wind": {
     "dir": "N",
-    "kmh": 16,
-    "txt": "mäßig, Böen bis 24 km/h"
+    "kmh": 25,
+    "txt": "mäßig, Böen bis 51 km/h"
    }
   },
   "2026-12-24": {
    "k": "part",
    "txt": "Teils sonnig",
-   "max": 16,
+   "max": 14,
    "min": 7,
-   "rain": 5,
+   "rain": 8,
    "wind": {
-    "dir": "N",
-    "kmh": 10,
-    "txt": "schwach, Böen bis 19 km/h"
+    "dir": "NNO",
+    "kmh": 22,
+    "txt": "mäßig, Böen bis 40 km/h"
    }
   },
   "2026-12-25": {
-   "k": "part",
-   "txt": "Teils sonnig",
-   "max": 16,
-   "min": 6,
-   "rain": 3,
+   "k": "sun",
+   "txt": "Sonnig",
+   "max": 17,
+   "min": 11,
+   "rain": 5,
    "wind": {
     "dir": "NNO",
-    "kmh": 10,
-    "txt": "schwach, Böen bis 20 km/h"
+    "kmh": 16,
+    "txt": "mäßig, Böen bis 30 km/h"
    }
   }
  },
