@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T06:38",
+ "asOf": "2026-12-20T13:52",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -658,79 +658,79 @@
    "rain": 53,
    "wind": {
     "dir": "W",
-    "kmh": 27,
-    "txt": "mäßig, Böen bis 59 km/h"
+    "kmh": 29,
+    "txt": "frisch, Böen bis 62 km/h"
    }
   },
   "2026-12-21": {
-   "k": "part",
-   "txt": "Teils sonnig",
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
    "max": 15,
-   "min": 11,
+   "min": 10,
    "rain": 0,
    "wind": {
     "dir": "NW",
-    "kmh": 29,
-    "txt": "mäßig, Böen bis 63 km/h"
+    "kmh": 30,
+    "txt": "frisch, Böen bis 63 km/h"
    }
   },
   "2026-12-22": {
    "k": "rain",
    "txt": "Einzelne Schauer",
    "max": 14,
-   "min": 7,
-   "rain": 95,
+   "min": 8,
+   "rain": 88,
    "wind": {
-    "dir": "NW",
-    "kmh": 26,
-    "txt": "mäßig, Böen bis 56 km/h"
+    "dir": "NNW",
+    "kmh": 22,
+    "txt": "mäßig, Böen bis 49 km/h"
    }
   },
   "2026-12-23": {
-   "k": "rain",
-   "txt": "Leichter Regen",
-   "max": 15,
-   "min": 5,
-   "rain": 36,
+   "k": "sun",
+   "txt": "Überwiegend sonnig, vereinzelt Tropfen",
+   "max": 16,
+   "min": 6,
+   "rain": 39,
    "wind": {
     "dir": "NNO",
-    "kmh": 25,
-    "txt": "mäßig, Böen bis 52 km/h"
+    "kmh": 28,
+    "txt": "mäßig, Böen bis 60 km/h"
    }
   },
   "2026-12-24": {
    "k": "sun",
-   "txt": "Sonnig",
-   "max": 19,
+   "txt": "Überwiegend sonnig",
+   "max": 17,
    "min": 5,
-   "rain": 0,
+   "rain": 3,
    "wind": {
-    "dir": "N",
-    "kmh": 8,
-    "txt": "schwach, Böen bis 17 km/h"
+    "dir": "NNO",
+    "kmh": 7,
+    "txt": "schwach, Böen bis 21 km/h"
    }
   },
   "2026-12-25": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 17,
-   "min": 7,
+   "max": 20,
+   "min": 5,
    "rain": 0,
    "wind": {
-    "dir": "NNW",
-    "kmh": 8,
-    "txt": "schwach, Böen bis 17 km/h"
+    "dir": "WNW",
+    "kmh": 15,
+    "txt": "mäßig, Böen bis 29 km/h"
    }
   },
   "2026-12-26": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 19,
-   "min": 7,
+   "max": 22,
+   "min": 11,
    "rain": 0,
    "wind": {
     "dir": "NNW",
-    "kmh": 7,
+    "kmh": 6,
     "txt": "schwach, Böen bis 13 km/h"
    }
   }
