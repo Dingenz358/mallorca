@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T11:46",
+ "asOf": "2026-12-22T20:38",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -682,80 +682,80 @@
    "rain": 100,
    "wind": {
     "dir": "NW",
-    "kmh": 22,
-    "txt": "mäßig, Böen bis 49 km/h"
+    "kmh": 21,
+    "txt": "mäßig, Böen bis 46 km/h"
    }
   },
   "2026-12-23": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 16,
-   "min": 6,
-   "rain": 18,
+   "max": 15,
+   "min": 4,
+   "rain": 8,
    "wind": {
     "dir": "NNO",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 45 km/h"
+    "kmh": 24,
+    "txt": "mäßig, Böen bis 53 km/h"
    }
   },
   "2026-12-24": {
    "k": "sun",
    "txt": "Sonnig",
    "max": 17,
-   "min": 5,
+   "min": 4,
    "rain": 0,
    "wind": {
     "dir": "NW",
-    "kmh": 11,
-    "txt": "schwach, Böen bis 24 km/h"
+    "kmh": 14,
+    "txt": "mäßig, Böen bis 29 km/h"
    }
   },
   "2026-12-25": {
-   "k": "part",
-   "txt": "Teils sonnig",
+   "k": "sun",
+   "txt": "Sonnig",
    "max": 21,
    "min": 8,
    "rain": 0,
    "wind": {
-    "dir": "NNW",
-    "kmh": 8,
-    "txt": "schwach, Böen bis 23 km/h"
+    "dir": "WNW",
+    "kmh": 10,
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-26": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 18,
+   "max": 21,
    "min": 6,
    "rain": 0,
    "wind": {
     "dir": "NO",
-    "kmh": 6,
-    "txt": "schwach, Böen bis 13 km/h"
+    "kmh": 10,
+    "txt": "schwach, Böen bis 20 km/h"
    }
   },
   "2026-12-27": {
-   "k": "part",
-   "txt": "Teils sonnig",
+   "k": "sun",
+   "txt": "Sonnig",
    "max": 17,
    "min": 6,
-   "rain": 7,
+   "rain": 16,
    "wind": {
-    "dir": "N",
-    "kmh": 8,
-    "txt": "schwach, Böen bis 18 km/h"
+    "dir": "NO",
+    "kmh": 6,
+    "txt": "schwach, Böen bis 12 km/h"
    }
   },
   "2026-12-28": {
    "k": "part",
    "txt": "Teils sonnig",
-   "max": 15,
-   "min": 10,
-   "rain": 8,
+   "max": 16,
+   "min": 8,
+   "rain": 18,
    "wind": {
     "dir": "NO",
-    "kmh": 24,
-    "txt": "mäßig, Böen bis 46 km/h"
+    "kmh": 10,
+    "txt": "schwach, Böen bis 19 km/h"
    }
   }
  },
