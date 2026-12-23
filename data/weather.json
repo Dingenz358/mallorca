@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T02:45",
+ "asOf": "2026-12-23T11:54",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -691,83 +691,83 @@
    "txt": "Sonnig",
    "max": 15,
    "min": 5,
-   "rain": 8,
+   "rain": 18,
    "wind": {
     "dir": "NNO",
-    "kmh": 23,
-    "txt": "mäßig, Böen bis 50 km/h"
+    "kmh": 21,
+    "txt": "mäßig, Böen bis 46 km/h"
    }
   },
   "2026-12-24": {
    "k": "sun",
    "txt": "Sonnig",
    "max": 17,
-   "min": 4,
+   "min": 5,
    "rain": 0,
    "wind": {
     "dir": "NW",
-    "kmh": 12,
-    "txt": "schwach, Böen bis 27 km/h"
+    "kmh": 10,
+    "txt": "schwach, Böen bis 24 km/h"
    }
   },
   "2026-12-25": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 21,
-   "min": 10,
+   "max": 22,
+   "min": 8,
    "rain": 0,
    "wind": {
-    "dir": "WNW",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 27 km/h"
+    "dir": "W",
+    "kmh": 9,
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-26": {
    "k": "sun",
    "txt": "Sonnig",
-   "max": 21,
+   "max": 19,
    "min": 6,
    "rain": 0,
    "wind": {
-    "dir": "NO",
+    "dir": "ONO",
     "kmh": 6,
     "txt": "schwach, Böen bis 12 km/h"
    }
   },
   "2026-12-27": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 15,
-   "min": 5,
-   "rain": 16,
+   "k": "rain",
+   "txt": "Einzelne Schauer",
+   "max": 16,
+   "min": 7,
+   "rain": 14,
    "wind": {
-    "dir": "N",
-    "kmh": 13,
-    "txt": "mäßig, Böen bis 34 km/h"
+    "dir": "NO",
+    "kmh": 15,
+    "txt": "mäßig, Böen bis 33 km/h"
    }
   },
   "2026-12-28": {
-   "k": "part",
-   "txt": "Teils sonnig",
-   "max": 16,
-   "min": 8,
-   "rain": 18,
+   "k": "rain",
+   "txt": "Leichter Regen",
+   "max": 14,
+   "min": 10,
+   "rain": 16,
    "wind": {
     "dir": "NO",
-    "kmh": 10,
-    "txt": "schwach, Böen bis 19 km/h"
+    "kmh": 32,
+    "txt": "frisch, Böen bis 67 km/h"
    }
   },
   "2026-12-29": {
    "k": "part",
    "txt": "Teils sonnig",
    "max": 15,
-   "min": 6,
+   "min": 8,
    "rain": 8,
    "wind": {
-    "dir": "NNO",
-    "kmh": 6,
-    "txt": "schwach, Böen bis 12 km/h"
+    "dir": "WNW",
+    "kmh": 10,
+    "txt": "schwach, Böen bis 21 km/h"
    }
   }
  },
