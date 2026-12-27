@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27T07:33",
+ "asOf": "2026-12-27T14:58",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -736,36 +736,36 @@
   },
   "2026-12-27": {
    "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 18,
-   "min": 4,
+   "txt": "Bedeckt",
+   "max": 17,
+   "min": 5,
    "rain": 3,
    "wind": {
-    "dir": "NNW",
-    "kmh": 15,
-    "txt": "mäßig, Böen bis 34 km/h"
+    "dir": "N",
+    "kmh": 16,
+    "txt": "mäßig, Böen bis 36 km/h"
    }
   },
   "2026-12-28": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 18,
    "min": 6,
    "rain": 0,
    "wind": {
     "dir": "N",
-    "kmh": 9,
-    "txt": "schwach, Böen bis 20 km/h"
+    "kmh": 10,
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-29": {
-   "k": "part",
-   "txt": "Teils sonnig",
-   "max": 17,
+   "k": "cloud",
+   "txt": "Überwiegend bewölkt, vereinzelt Tropfen",
+   "max": 16,
    "min": 6,
-   "rain": 0,
+   "rain": 5,
    "wind": {
-    "dir": "WSW",
+    "dir": "NNW",
     "kmh": 9,
     "txt": "schwach, Böen bis 20 km/h"
    }
@@ -774,48 +774,48 @@
    "k": "cloud",
    "txt": "Bedeckt",
    "max": 17,
-   "min": 9,
-   "rain": 0,
+   "min": 12,
+   "rain": 3,
    "wind": {
-    "dir": "SW",
+    "dir": "SSW",
     "kmh": 13,
     "txt": "mäßig, Böen bis 28 km/h"
    }
   },
   "2026-12-31": {
-   "k": "part",
-   "txt": "Teils sonnig",
-   "max": 16,
-   "min": 11,
+   "k": "cloud",
+   "txt": "Überwiegend bewölkt, vereinzelt Tropfen",
+   "max": 15,
+   "min": 12,
    "rain": 18,
+   "wind": {
+    "dir": "WNW",
+    "kmh": 17,
+    "txt": "mäßig, Böen bis 39 km/h"
+   }
+  },
+  "2027-01-01": {
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
+   "max": 15,
+   "min": 12,
+   "rain": 11,
    "wind": {
     "dir": "WNW",
     "kmh": 21,
     "txt": "mäßig, Böen bis 46 km/h"
    }
   },
-  "2027-01-01": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 14,
-   "min": 11,
-   "rain": 7,
-   "wind": {
-    "dir": "WNW",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 38 km/h"
-   }
-  },
   "2027-01-02": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 15,
-   "min": 12,
+   "k": "cloud",
+   "txt": "Überwiegend bewölkt",
+   "max": 16,
+   "min": 13,
    "rain": 5,
    "wind": {
     "dir": "WSW",
-    "kmh": 15,
-    "txt": "mäßig, Böen bis 31 km/h"
+    "kmh": 26,
+    "txt": "mäßig, Böen bis 52 km/h"
    }
   }
  },
