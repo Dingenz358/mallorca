@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T02:41",
+ "asOf": "2026-12-28T13:26",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -748,37 +748,37 @@
   },
   "2026-12-28": {
    "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "txt": "Sonnig",
    "max": 18,
-   "min": 6,
+   "min": 7,
    "rain": 0,
    "wind": {
     "dir": "N",
-    "kmh": 9,
-    "txt": "schwach, Böen bis 21 km/h"
+    "kmh": 12,
+    "txt": "schwach, Böen bis 25 km/h"
    }
   },
   "2026-12-29": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt, vereinzelt Tropfen",
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
    "max": 17,
-   "min": 6,
-   "rain": 5,
+   "min": 5,
+   "rain": 0,
    "wind": {
-    "dir": "ONO",
-    "kmh": 9,
-    "txt": "schwach, Böen bis 21 km/h"
+    "dir": "NO",
+    "kmh": 10,
+    "txt": "schwach, Böen bis 22 km/h"
    }
   },
   "2026-12-30": {
    "k": "cloud",
-   "txt": "Bedeckt, vereinzelt Tropfen",
+   "txt": "Bedeckt",
    "max": 17,
-   "min": 11,
-   "rain": 5,
+   "min": 8,
+   "rain": 0,
    "wind": {
-    "dir": "SSW",
-    "kmh": 13,
+    "dir": "SW",
+    "kmh": 14,
     "txt": "mäßig, Böen bis 30 km/h"
    }
   },
@@ -786,32 +786,32 @@
    "k": "part",
    "txt": "Teils sonnig",
    "max": 16,
-   "min": 12,
-   "rain": 5,
+   "min": 11,
+   "rain": 2,
    "wind": {
     "dir": "WNW",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 43 km/h"
+    "kmh": 18,
+    "txt": "mäßig, Böen bis 40 km/h"
    }
   },
   "2027-01-01": {
-   "k": "part",
-   "txt": "Teils sonnig",
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
    "max": 15,
-   "min": 10,
-   "rain": 9,
+   "min": 9,
+   "rain": 3,
    "wind": {
     "dir": "WNW",
-    "kmh": 17,
-    "txt": "mäßig, Böen bis 38 km/h"
+    "kmh": 18,
+    "txt": "mäßig, Böen bis 37 km/h"
    }
   },
   "2027-01-02": {
    "k": "cloud",
    "txt": "Bedeckt",
    "max": 16,
-   "min": 13,
-   "rain": 10,
+   "min": 10,
+   "rain": 14,
    "wind": {
     "dir": "WSW",
     "kmh": 18,
@@ -823,7 +823,7 @@
    "txt": "Leichter Regen",
    "max": 18,
    "min": 14,
-   "rain": 23,
+   "rain": 25,
    "wind": {
     "dir": "WNW",
     "kmh": 39,
