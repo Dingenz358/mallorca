@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T01:00",
+ "asOf": "2026-12-31T08:20",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -786,60 +786,60 @@
    "k": "part",
    "txt": "Teils sonnig",
    "max": 16,
-   "min": 10,
+   "min": 11,
    "rain": 3,
    "wind": {
     "dir": "NW",
-    "kmh": 23,
-    "txt": "mäßig, Böen bis 47 km/h"
+    "kmh": 24,
+    "txt": "mäßig, Böen bis 49 km/h"
    }
   },
   "2027-01-01": {
    "k": "part",
    "txt": "Teils sonnig",
    "max": 15,
-   "min": 5,
+   "min": 4,
    "rain": 0,
    "wind": {
     "dir": "W",
-    "kmh": 23,
-    "txt": "mäßig, Böen bis 46 km/h"
+    "kmh": 22,
+    "txt": "mäßig, Böen bis 45 km/h"
    }
   },
   "2027-01-02": {
    "k": "cloud",
    "txt": "Bedeckt",
-   "max": 18,
-   "min": 11,
-   "rain": 15,
+   "max": 17,
+   "min": 12,
+   "rain": 16,
    "wind": {
-    "dir": "WSW",
-    "kmh": 20,
-    "txt": "mäßig, Böen bis 42 km/h"
+    "dir": "W",
+    "kmh": 25,
+    "txt": "mäßig, Böen bis 50 km/h"
    }
   },
   "2027-01-03": {
-   "k": "rain",
-   "txt": "Einzelne Schauer",
-   "max": 13,
-   "min": 5,
-   "rain": 48,
+   "k": "sun",
+   "txt": "Überwiegend sonnig, vereinzelt Tropfen",
+   "max": 15,
+   "min": 8,
+   "rain": 37,
    "wind": {
     "dir": "NNW",
-    "kmh": 18,
-    "txt": "mäßig, Böen bis 39 km/h"
+    "kmh": 28,
+    "txt": "mäßig, Böen bis 61 km/h"
    }
   },
   "2027-01-04": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
-   "max": 14,
+   "k": "cloud",
+   "txt": "Bedeckt",
+   "max": 17,
    "min": 3,
-   "rain": 26,
+   "rain": 14,
    "wind": {
-    "dir": "N",
-    "kmh": 19,
-    "txt": "mäßig, Böen bis 38 km/h"
+    "dir": "W",
+    "kmh": 21,
+    "txt": "mäßig, Böen bis 42 km/h"
    }
   },
   "2027-01-05": {
@@ -849,9 +849,9 @@
    "min": 4,
    "rain": 0,
    "wind": {
-    "dir": "NNW",
-    "kmh": 11,
-    "txt": "schwach, Böen bis 22 km/h"
+    "dir": "NW",
+    "kmh": 15,
+    "txt": "mäßig, Böen bis 32 km/h"
    }
   },
   "2027-01-06": {
@@ -859,7 +859,7 @@
    "txt": "Sonnig",
    "max": 18,
    "min": 10,
-   "rain": 3,
+   "rain": 0,
    "wind": {
     "dir": "NNW",
     "kmh": 8,
