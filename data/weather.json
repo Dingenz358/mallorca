@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T18:17",
+ "asOf": "2026-12-31T01:00",
  "days": {
   "2026-10-26": {
    "k": "sun",
@@ -783,75 +783,87 @@
    }
   },
   "2026-12-31": {
-   "k": "sun",
-   "txt": "Überwiegend sonnig",
+   "k": "part",
+   "txt": "Teils sonnig",
    "max": 16,
-   "min": 9,
-   "rain": 0,
+   "min": 10,
+   "rain": 3,
    "wind": {
     "dir": "NW",
     "kmh": 23,
-    "txt": "mäßig, Böen bis 46 km/h"
+    "txt": "mäßig, Böen bis 47 km/h"
    }
   },
   "2027-01-01": {
    "k": "part",
    "txt": "Teils sonnig",
    "max": 15,
-   "min": 10,
+   "min": 5,
    "rain": 0,
    "wind": {
     "dir": "W",
-    "kmh": 24,
-    "txt": "mäßig, Böen bis 49 km/h"
+    "kmh": 23,
+    "txt": "mäßig, Böen bis 46 km/h"
    }
   },
   "2027-01-02": {
    "k": "cloud",
    "txt": "Bedeckt",
    "max": 18,
-   "min": 12,
-   "rain": 18,
+   "min": 11,
+   "rain": 15,
    "wind": {
-    "dir": "W",
-    "kmh": 29,
-    "txt": "frisch, Böen bis 59 km/h"
+    "dir": "WSW",
+    "kmh": 20,
+    "txt": "mäßig, Böen bis 42 km/h"
    }
   },
   "2027-01-03": {
-   "k": "cloud",
-   "txt": "Überwiegend bewölkt",
-   "max": 14,
-   "min": 7,
-   "rain": 36,
+   "k": "rain",
+   "txt": "Einzelne Schauer",
+   "max": 13,
+   "min": 5,
+   "rain": 48,
    "wind": {
-    "dir": "NW",
-    "kmh": 29,
-    "txt": "frisch, Böen bis 59 km/h"
+    "dir": "NNW",
+    "kmh": 18,
+    "txt": "mäßig, Böen bis 39 km/h"
    }
   },
   "2027-01-04": {
-   "k": "cloud",
-   "txt": "Bedeckt",
+   "k": "sun",
+   "txt": "Überwiegend sonnig",
    "max": 14,
-   "min": 5,
-   "rain": 21,
+   "min": 3,
+   "rain": 26,
    "wind": {
-    "dir": "W",
-    "kmh": 8,
-    "txt": "schwach, Böen bis 16 km/h"
+    "dir": "N",
+    "kmh": 19,
+    "txt": "mäßig, Böen bis 38 km/h"
    }
   },
   "2027-01-05": {
+   "k": "cloud",
+   "txt": "Überwiegend bewölkt",
+   "max": 15,
+   "min": 4,
+   "rain": 0,
+   "wind": {
+    "dir": "NNW",
+    "kmh": 11,
+    "txt": "schwach, Böen bis 22 km/h"
+   }
+  },
+  "2027-01-06": {
    "k": "sun",
    "txt": "Sonnig",
    "max": 18,
-   "min": 8,
-   "rain": 0,
+   "min": 10,
+   "rain": 3,
    "wind": {
-    "dir": "NW",
-    "kmh": 35,
-    "txt": "frisch, Böen bis 66 km/h"
+    "dir": "NNW",
+    "kmh": 8,
+    "txt": "schwach, Böen bis 16 km/h"
    }
   }
  },
